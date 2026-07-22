@@ -1,0 +1,53 @@
+.diferencial .section-lead {
+  margin-bottom: 40px;
+}
+
+.diferencial-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .diferencial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1000px) {
+  .diferencial-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.diff-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 30px 24px;
+  box-shadow: 0 12px 30px rgba(121, 41, 48, 0.08);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.diff-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 36px rgba(121, 41, 48, 0.14);
+}
+
+.diff-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: var(--bg-light);
+  color: var(--icon-accent);
+  margin-bottom: 18px;
+  font-size: 1.7rem;
+}
+
+.diff-card h3 {
+  font-size: 1.05rem;
+}
+.diff-card p {
+  font-size: 0.92rem;
+}

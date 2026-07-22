@@ -1,0 +1,58 @@
+.servicos-grid {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 780px) {
+  .servicos-grid {
+    grid-template-columns: 1.2fr 1fr;
+  }
+}
+
+.service-card {
+  background: var(--white);
+  border: 2px solid var(--white);
+  border-radius: var(--radius);
+  padding: 36px 32px;
+  box-shadow: 0 16px 36px rgba(121, 41, 48, 0.1);
+}
+
+.service-main {
+  border-color: var(--brand-primary);
+}
+
+.service-card > p {
+  margin-bottom: 14px;
+}
+
+.service-label {
+  font-weight: 600;
+  color: var(--brand-primary);
+  margin-top: 6px;
+  margin-bottom: 12px !important;
+}
+
+.check-list {
+  margin-bottom: 26px;
+}
+.check-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.check-bullet {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--icon-accent);
+  color: var(--white);
+  font-size: 0.8rem;
+}

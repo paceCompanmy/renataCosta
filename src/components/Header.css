@@ -1,0 +1,92 @@
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(252, 236, 233, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid rgba(121, 41, 48, 0.08);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.logo {
+  font-family: var(--font-title);
+  font-weight: 700;
+  color: var(--brand-primary);
+  font-size: 1.15rem;
+}
+.logo span {
+  display: block;
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: 0.62rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-accent);
+}
+
+.nav-links {
+  display: none;
+  gap: 28px;
+}
+.nav-links a {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-accent);
+  transition: color 0.2s ease;
+}
+.nav-links a:hover {
+  color: var(--brand-primary);
+}
+
+.header-cta {
+  display: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: var(--brand-primary);
+  cursor: pointer;
+  padding: 4px;
+}
+
+.mobile-nav {
+  overflow: hidden;
+}
+.mobile-nav-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding-bottom: 24px;
+}
+.mobile-nav-inner a:not(.btn) {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-accent);
+}
+.mobile-nav-inner .btn {
+  margin-top: 6px;
+  align-self: flex-start;
+}
+
+@media (min-width: 860px) {
+  .nav-links {
+    display: flex;
+  }
+  .header-cta {
+    display: inline-flex;
+  }
+  .menu-toggle {
+    display: none;
+  }
+}

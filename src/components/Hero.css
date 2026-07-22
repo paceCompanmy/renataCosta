@@ -1,0 +1,85 @@
+.hero {
+  padding-top: 56px;
+}
+
+.hero-grid {
+  display: grid;
+  gap: 40px;
+  align-items: center;
+}
+
+.hero-eyebrow {
+  margin-bottom: 16px;
+}
+
+.hero-text h1 {
+  font-size: clamp(2.1rem, 6vw, 3.2rem);
+  margin-bottom: 18px;
+}
+.brand-script {
+  font-size: 0.5em;
+  color: var(--text-accent);
+  font-weight: 600;
+  display: block;
+  margin-top: 6px;
+}
+
+.hero-lead {
+  font-size: 1.1rem;
+  max-width: 480px;
+  margin-bottom: 30px;
+  color: var(--text-accent);
+}
+
+.hero-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+.hero-ctas .btn svg {
+  font-size: 1.05em;
+}
+
+.hero-media {
+  position: relative;
+}
+
+.hero-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: var(--radius);
+  border: 6px solid var(--white);
+  box-shadow: 0 20px 45px rgba(121, 41, 48, 0.12);
+}
+
+.hero-badge {
+  position: absolute;
+  left: -16px;
+  bottom: -20px;
+  background: var(--white);
+  border-radius: var(--radius);
+  padding: 14px 20px;
+  box-shadow: 0 14px 32px rgba(121, 41, 48, 0.18);
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+.hero-badge strong {
+  font-family: var(--font-title);
+  font-size: 1.8rem;
+  color: var(--brand-primary);
+}
+.hero-badge span {
+  font-size: 0.72rem;
+  color: var(--text-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+@media (min-width: 860px) {
+  .hero-grid {
+    grid-template-columns: 1.1fr 0.9fr;
+  }
+}
